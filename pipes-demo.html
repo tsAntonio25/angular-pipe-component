@@ -1,0 +1,53 @@
+<h1 class="title">Angular Pipes</h1>
+
+<div class="card-container">
+
+  <div class="card">
+    <h2>Date Pipe</h2>
+    <p>Today's date: <strong>{{ presentDate | date }}</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>Async Pipe</h2>
+    <p>Seconds changing in time:</p>
+    <p class="highlight">{{ time$ | async | date:'mediumTime' }}</p>
+  </div>
+
+  <div class="card">
+    <h2>Currency Pipe</h2>
+    <p>Default: {{ price | currency:'':true }}</p>
+    <p>JPY: {{ price | currency:'JPY' }}</p>
+  </div>
+
+  <div class="card">
+    <h2>Slice Pipe</h2>
+    <p>Start index: {{ fruits | slice:2 }}</p>
+    <p>Start & end index: {{ fruits | slice:4 }}</p>
+    <p>Negative index: {{ fruits | slice:-2 }}</p>
+    <p>Negative start & end: {{ fruits | slice:-4:-2 }}</p>
+  </div>
+
+  <div class="card">
+    <h2>Decimal Pipe</h2>
+    <p>{{ dcnum1 | number:'3.1' }}</p>
+    <p>{{ dcnum2 | number:'2.1-4' }}</p>
+  </div>
+
+  <div class="card">
+    <h2>Uppercase Pipe</h2>
+    <p>Unformatted: {{ name }}</p>
+    <p>Formatted: {{ name | uppercase }}</p>
+  </div>
+
+  <div class="card">
+    <h2>Titlecase Pipe</h2>
+    <p>Unformatted: {{ myname }}</p>
+    <p>Formatted: {{ myname | titlecase }}</p>
+  </div>
+
+  <div class="card">
+    <h2>Percent Pipe</h2>
+    <p class="highlight">{{ num | percent }}</p>
+  </div>
+
+</div>
